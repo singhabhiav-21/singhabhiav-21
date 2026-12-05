@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=FFEC27&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps;Open+to+graduate+software+roles" />
-    <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=1D2B53&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps;Open+to+graduate+software+roles" alt="Backend and applied AI. Backend Engineering Intern at Solutra AI, Software Engineer at SpaceCorps. Open to graduate software roles." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=FFEC27&center=true&vCenter=true&width=720&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps+Technology;Open+to+graduate+software+roles" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=1D2B53&center=true&vCenter=true&width=720&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps+Technology;Open+to+graduate+software+roles" alt="Backend and applied AI. Backend Engineering Intern at Solutra AI, Software Engineer at SpaceCorps Technology. Open to graduate software roles." />
   </picture>
 </p>
 
@@ -33,7 +33,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 
 <br>
 
-### SpaceCorps
+### SpaceCorps Technology
 **Software Engineer**
 
 I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.

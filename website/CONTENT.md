@@ -1,6 +1,6 @@
 # Website content
 
-Collected on 2026-12-05 from the GitHub profile README, public GitHub data and public repo READMEs. Solutra and SpaceCorps text is from the write-ups Abhinav supplied. Private repos are not included.
+Collected on 2026-12-05 from the GitHub profile README, public GitHub data and public repo READMEs. Solutra and SpaceCorps Technology text is from the write-ups Abhinav supplied. Private repos are not included.
 
 ---
 
@@ -13,7 +13,7 @@ Collected on 2026-12-05 from the GitHub profile README, public GitHub data and p
 - **Education:** Final-year Computer Science student at Linnaeus University, Sweden
 - **Tagline:** Final-year CS student at Linnaeus University building backend systems and applied AI.
 - **Status:** Open to graduate software engineering roles
-- **Typing-line phrases used on the profile:** Backend & Applied AI · Backend Engineering Intern @ Solutra AI · Software Engineering Intern @ SpaceCorps · Open to graduate software roles
+- **Typing-line phrases used on the profile:** Backend & Applied AI · Backend Engineering Intern @ Solutra AI · Software Engineer @ SpaceCorps Technology · Open to graduate software roles
 
 ## Contact
 
@@ -46,7 +46,6 @@ Solutra builds an operating system for small companies, starting with real-estat
 - No labelled data existed, so I wrote labelling rules first, then judged 100+ buyer–property pairs, logging every rule change. Blind agreement with my supervisor's labels: 81% (Cohen's κ ≈ 0.60). Two properties sealed away as a held-out test
 - Evaluation rig scores any ranker against those labels with bootstrap confidence intervals; building it found and fixed bugs in agency scoping and held-out data handling
 - Learning ranker: reads buyers' own words across languages with embeddings in Postgres (pgvector), so *"ruhig, Meerblick"* can match *"tranquila, vistas al mar"*; learns per agency from viewings and rejections; handles negation ("no pool"); every suggestion has a reason traceable to a real sentence or event; falls back to the old rules with too little history
-- Honest result: most of the gain came from ranking more buyers, not from learning, and I reported it that way
 
 *AI assistant*
 - 50-task evaluation suite from real requests (drafting, questions about the agency's data, multi-step jobs, prompt-injection traps), every answer checked in code; runs against a seeded demo agency with deliberate contradictions and refuses to run on real or stale data
@@ -60,7 +59,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 - Re-ran the full suite and wrote up what improved, what didn't, and what might be noise
 
 *How I work*
-- Measure first, then change, then measure again. Report the result even when it's unflattering
+- Measure first, then change, then measure again
 - Put rules in code and let the model handle the language
 - One change per pull request, each with its own tests
 
@@ -68,7 +67,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 
 **Rules:** no Solutra repo links, internal code, customer names or screenshots.
 
-### SpaceCorps · Software Engineering Intern
+### SpaceCorps Technology · Software Engineer
 
 - **Company:** https://github.com/SpaceCorps
 - **Project:** [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust (Apache-2.0)
@@ -97,7 +96,7 @@ I proposed and lead the e-invoicing module (EN 16931, Germany and Sweden) for ob
 
 ## Projects
 
-### obop (open source, via SpaceCorps)
+### obop (open source, via SpaceCorps Technology)
 - **Repo:** https://github.com/SpaceCorps/obop
 - **One-liner:** An open-source business platform (ERP) in Rust. I proposed and lead its e-invoicing module (EN 16931, Germany and Sweden).
 - Built `obop-edi`, a Rust crate that reads German XRechnung invoices into one typed EN 16931 record (parties, lines, VAT and totals), with exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201))
