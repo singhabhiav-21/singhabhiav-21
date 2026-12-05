@@ -24,13 +24,14 @@
 **[SpaceCorps](https://github.com/SpaceCorps)** · Software Engineering Intern (part-time)  
 *Nov 2026 – present*
 
-I proposed the e-invoicing module (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust, and own its delivery plan: 3 stages, 12 issues.
+I proposed and lead the e-invoicing module (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
 
-- New crate `obop-edi` reads XRechnung (CII) invoices into one typed EN 16931 record, with safe XML input and exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201), merged); UBL reader in review ([#203](https://github.com/SpaceCorps/obop/pull/203))
-- All 48 cases in the official KoSIT XRechnung test suite are read
-- Next: Swedish Peppol BIS 3.0 samples and EN 16931 business rule validation
+- Built `obop-edi`, a Rust crate that reads German XRechnung invoices into one typed EN 16931 record (parties, lines, VAT and totals), with exact decimals for money
+- Hardened the XML input (no DTDs, limits on document size, safe failure on broken files) and verified it against the official KoSIT XRechnung test suite
+- Pinned the official CEN validation artefacts and Peppol BIS Billing versions the project builds against
+- Accounting and invoicing: reversing a journal entry books the opposite entry as a draft for review; optional issue and due dates, refusing a due date before the issue date; documented which actions trigger side effects
 
-`Rust` `XML (CII / UBL)` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
+`Rust` `XML` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
 </td>
 <td width="50%" valign="top">
@@ -40,10 +41,10 @@ I proposed the e-invoicing module (EN 16931, Germany and Sweden) for [obop](http
 
 Solutra builds an operating system for small companies, starting with real-estate agencies. I've worked on two of its AI systems, making each one measurable first, then improving what the numbers showed.
 
-- **Buyer–property matching:** hand-labelled 100+ buyer–property pairs (81% blind agreement with the founder, Cohen's κ ≈ 0.60), built an evaluation rig with bootstrap confidence intervals, and a ranker that matches buyers' own words across languages using pgvector embeddings
+- **Buyer–property matching:** hand-labelled 100+ buyer–property pairs (81% blind agreement with my supervisor, Cohen's κ ≈ 0.60), built an evaluation rig with bootstrap confidence intervals, and a ranker that matches buyers' own words across languages using pgvector embeddings
 - **AI assistant:** a 50-task evaluation suite from real requests, including prompt-injection traps, with every answer checked in code for language, facts, invented numbers or times, and unrequested actions
 - **Fixes from the results:** one personal letter per buyer in a single step (the clearest gain on re-measuring), chat history stored per user with row-level security and erased on GDPR requests, and a ranked morning list computed in code
-- 13+ pull requests, one change each with its own tests, reviewed by the founder
+- 13+ pull requests, one change each with its own tests, reviewed by my supervisor
 
 `Node.js` `React` `PostgreSQL / Supabase` `pgvector` `Claude API (tool use)` `OpenAI embeddings`
 
