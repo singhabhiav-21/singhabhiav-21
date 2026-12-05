@@ -8,9 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://singhabhiav-21.github.io/singhabhiav-21/"><img src="https://img.shields.io/badge/Website-FFEC27?style=for-the-badge&logo=githubpages&logoColor=black" alt="Personal website" /></a>
   <a href="https://www.linkedin.com/in/abhinav-singh-0b66a1320/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:abhinav.singh9421@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://fintracker-kw1h.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="FinTracker live demo" /></a>
+  <a href="https://fintracker-kw1h.onrender.com"><img src="https://img.shields.io/badge/FinTracker_Demo-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="FinTracker demo" /></a>
 </p>
 
 <p align="center">Final-year Computer Science student at Linnaeus University, Sweden</p>
