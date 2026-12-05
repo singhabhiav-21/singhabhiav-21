@@ -63,7 +63,7 @@
   .star.blink { animation: blink 2.4s steps(2) infinite; }
   @keyframes blink { 50% { opacity: .15; } }
 
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 20px 0; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 32px clamp(20px, 4vw, 56px) 0; }
 
   /* chunky pixel box: outline + inner bevel + hard drop shadow */
   .box {
