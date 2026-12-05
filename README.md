@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b82f6,100:8b5cf6&height=200&section=header&text=Abhinav%20Singh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Abhinav Singh" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;AI+Engineering+Intern+%40+Solutra+AI;Software+Engineering+Intern+%40+SpaceCorps;Open+to+graduate+software+roles" alt="Backend and applied AI. Intern at Solutra AI and SpaceCorps. Open to graduate software roles." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineering+Intern+%40+SpaceCorps;Open+to+graduate+software+roles" alt="Backend and applied AI. Intern at Solutra AI and SpaceCorps. Open to graduate software roles." />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 ## 💼 Experience
 
 ### 🤖 Solutra AI
-**AI Engineering Intern (part-time)** · Stockholm · Oct 2026 – present
+**Backend Engineering Intern**
 
 Solutra builds an operating system for small companies, starting with real-estate agencies. I've worked on two of its AI systems, making each one measurable first, then improving what the numbers showed.
 
@@ -31,7 +31,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 <br>
 
 ### 🧾 SpaceCorps
-**Software Engineering Intern (part-time)** · Nov 2026 – present
+**Software Engineering Intern**
 
 I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
 
