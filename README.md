@@ -31,7 +31,8 @@ Solutra builds an operating system for small companies, starting with real-estat
 <br>
 
 ### SpaceCorps
-**Software Engineering Intern**
+**Software Engineering**
+
 
 I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
 
