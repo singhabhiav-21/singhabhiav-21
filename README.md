@@ -1,7 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b82f6,100:8b5cf6&height=200&section=header&text=Abhinav%20Singh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Abhinav Singh" />
+<img width="100%" src="assets/pixel/header.svg" alt="Abhinav Singh" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineering+Intern+%40+SpaceCorps;Open+to+graduate+software+roles" alt="Backend and applied AI. Intern at Solutra AI and SpaceCorps. Open to graduate software roles." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=FFEC27&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps;Open+to+graduate+software+roles" />
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=1D2B53&center=true&vCenter=true&width=600&lines=Backend+%26+Applied+AI;Backend+Engineering+Intern+%40+Solutra+AI;Software+Engineer+%40+SpaceCorps;Open+to+graduate+software+roles" alt="Backend and applied AI. Backend Engineering Intern at Solutra AI, Software Engineer at SpaceCorps. Open to graduate software roles." />
+  </picture>
 </p>
 
 <p align="center">
@@ -14,7 +17,7 @@
 
 ---
 
-## Experience
+## <img src="assets/pixel/icon-case.svg" width="28" alt="" /> Experience
 
 ### Solutra AI
 **Backend Engineering Intern**
@@ -31,8 +34,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 <br>
 
 ### SpaceCorps
-**Software Engineering**
-
+**Software Engineer**
 
 I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
 
@@ -43,7 +45,7 @@ I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) fo
 
 `Rust` `XML` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
-## Featured Projects
+## <img src="assets/pixel/icon-chest.svg" width="28" alt="" /> Featured Projects
 
 ### [Resume Grader](https://github.com/singhabhiav-21/resume_grader)
 CV analysis tool that extracts structured data from resumes and compares them to job descriptions using semantic search.
@@ -67,7 +69,7 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 
 `Python` `FastAPI` `MySQL` `GitHub Actions`
 
-## Tech Stack
+## <img src="assets/pixel/icon-star.svg" width="28" alt="" /> Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,rust,java,js,fastapi,spring,nodejs,react,postgres,mysql,supabase,docker,git,githubactions&perline=7" alt="Python, Rust, Java, JavaScript, FastAPI, Spring, Node.js, React, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions" />
@@ -75,13 +77,13 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 
 <p align="center">Also: Claude API (tool use) · pgvector · ChromaDB · sentence-transformers</p>
 
-## Ask Me About
+## <img src="assets/pixel/icon-mail.svg" width="28" alt="" /> Ask Me About
 
 Backend and API design · LLM evaluation · RAG · E-invoicing (EN 16931, XRechnung, Peppol)
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or at [abhinav.singh9421@gmail.com](mailto:abhinav.singh9421@gmail.com).
 
-## GitHub Activity
+## <img src="assets/pixel/icon-bolt.svg" width="24" alt="" /> GitHub Activity
 
 <p align="center">
   <picture>
@@ -97,4 +99,4 @@ Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or 
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:3b82f6,100:1a1b27&height=100&section=footer" alt="" />
+<img width="100%" src="assets/pixel/footer.svg" alt="" />
