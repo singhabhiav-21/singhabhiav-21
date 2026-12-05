@@ -35,16 +35,17 @@ I proposed the e-invoicing module (EN 16931, Germany and Sweden) for [obop](http
 </td>
 <td width="50%" valign="top">
 
-**Solutra AI** · AI Engineering Intern  
-*Stockholm · Nov 2026 – present*
+**Solutra AI** · AI Engineering Intern (part-time)  
+*Stockholm · Oct 2026 – present*
 
-Solutra builds a CRM for real-estate agencies with an AI assistant at its centre. I made the assistant measurable, then fixed what the numbers showed.
+Solutra builds an operating system for small companies, starting with real-estate agencies. I've worked on two of its AI systems, making each one measurable first, then improving what the numbers showed.
 
-- Evaluation suite from real agent requests, every answer checked in code: right language, facts in the data, no invented numbers or times, no actions nobody asked for
-- Writing to groups: one personal letter per buyer in a single step, the clearest gain in the next measurement
-- A ranked "what do I do first today?" list per agent, computed in code rather than guessed by the model; agent corrections saved as lasting facts
+- **Buyer–property matching:** hand-labelled 100+ buyer–property pairs (81% blind agreement with the founder, Cohen's κ ≈ 0.60), built an evaluation rig with bootstrap confidence intervals, and a ranker that matches buyers' own words across languages using pgvector embeddings
+- **AI assistant:** a 50-task evaluation suite from real requests, including prompt-injection traps, with every answer checked in code for language, facts, invented numbers or times, and unrequested actions
+- **Fixes from the results:** one personal letter per buyer in a single step (the clearest gain on re-measuring), chat history stored per user with row-level security and erased on GDPR requests, and a ranked morning list computed in code
+- 13+ pull requests, one change each with its own tests, reviewed by the founder
 
-`Node.js` `React` `PostgreSQL / Supabase` `Claude API (tool use)`
+`Node.js` `React` `PostgreSQL / Supabase` `pgvector` `Claude API (tool use)` `OpenAI embeddings`
 
 </td>
 </tr>
