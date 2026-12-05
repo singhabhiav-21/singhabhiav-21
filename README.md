@@ -17,25 +17,38 @@
 
 ### Currently Working On
 
-#### Software Engineering Intern (part-time) · [SpaceCorps](https://github.com/SpaceCorps)
-*Nov 2026 – present* · [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Proposed the e-invoicing module (EN 16931, Germany and Sweden) and own its delivery plan: 3 stages, 12 issues. Next: Swedish Peppol BIS 3.0 samples and EN 16931 business rule validation
-- Built `obop-edi`, a new crate that reads XRechnung (CII) invoices into one typed EN 16931 record, with safe XML input and exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201), merged); UBL reader for invoices and credit notes ([#203](https://github.com/SpaceCorps/obop/pull/203), in review)
-- All 48 cases in the official KoSIT XRechnung test suite are read; German test invoices with expected results, provenance and SHA-256 hashes ([#202](https://github.com/SpaceCorps/obop/pull/202), in review)
-- Also merged: pinned CEN validation artefacts and Peppol BIS Billing versions ([#166](https://github.com/SpaceCorps/obop/pull/166)), journal entry reversal ([#126](https://github.com/SpaceCorps/obop/pull/126)), invoice issue and due dates ([#127](https://github.com/SpaceCorps/obop/pull/127)), documentation on effects ([#139](https://github.com/SpaceCorps/obop/pull/139))
+**[SpaceCorps](https://github.com/SpaceCorps)** · Software Engineering Intern (part-time)  
+*Nov 2026 – present*
+
+I proposed the e-invoicing module (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust, and own its delivery plan: 3 stages, 12 issues.
+
+- New crate `obop-edi` reads XRechnung (CII) invoices into one typed EN 16931 record, with safe XML input and exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201), merged); UBL reader in review ([#203](https://github.com/SpaceCorps/obop/pull/203))
+- All 48 cases in the official KoSIT XRechnung test suite are read
+- Next: Swedish Peppol BIS 3.0 samples and EN 16931 business rule validation
 
 `Rust` `XML (CII / UBL)` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
-#### AI Engineering Intern · [Solutra AI](experience/solutra.md)
-*Nov 2026 – present* · A CRM for real-estate agencies with an AI assistant at its centre
+</td>
+<td width="50%" valign="top">
 
-- Built an evaluation suite from real agent requests, with every answer checked in code: right language, facts in the data, no invented numbers or times, no actions nobody asked for
-- Writing to groups: one personal letter per buyer in a single step instead of a loop, the clearest gain in the next measurement
-- Corrections saved as lasting facts about a person; weekday shown next to every date, removing a whole class of wrong-day mistakes
-- A ranked "what do I do first today?" list per agent, computed in code, with a ready action for each point
+**Solutra AI** · AI Engineering Intern  
+*Stockholm · Nov 2026 – present*
 
-`Node.js` `React` `PostgreSQL / Supabase` `Claude API (tool use)` `automated evaluation` · [Read more →](experience/solutra.md)
+Solutra builds a CRM for real-estate agencies with an AI assistant at its centre. I made the assistant measurable, then fixed what the numbers showed.
+
+- Evaluation suite from real agent requests, every answer checked in code: right language, facts in the data, no invented numbers or times, no actions nobody asked for
+- Writing to groups: one personal letter per buyer in a single step, the clearest gain in the next measurement
+- A ranked "what do I do first today?" list per agent, computed in code rather than guessed by the model; agent corrections saved as lasting facts
+
+`Node.js` `React` `PostgreSQL / Supabase` `Claude API (tool use)`
+
+</td>
+</tr>
+</table>
 
 ---
 
