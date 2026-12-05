@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Abhinav </h1>
 
 <p align="center">
-  Final-year Computer Science student at Linnaeus University, Sweden.<br>
-  Software Engineering Intern at <a href="https://github.com/SpaceCorps">SpaceCorps</a> and AI Engineering Intern at Solutra AI.
+  Final-year CS student at Linnaeus University building backend systems and applied AI.
 </p>
 
 <p align="center">
@@ -16,70 +15,27 @@
 
 ---
 
-### About Me
+### Currently Working On
 
-- Backend systems in Rust, Python and Node.js: typed data models, safe input handling, tested changes
-- Applied AI: LLM evaluation and retrieval-augmented generation (RAG); Resume Grader uses semantic search to match CVs to job descriptions
-- Now: building e-invoicing in an open-source Rust ERP at SpaceCorps, and measuring and improving an AI assistant at Solutra AI
+#### Software Engineering Intern (part-time) · [SpaceCorps](https://github.com/SpaceCorps)
+*Nov 2026 – present* · [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust
 
----
-
-### Experience
-
-#### Software Engineering Intern · [SpaceCorps](https://github.com/SpaceCorps) (part-time)
-*Nov 2026 – present* · Project: [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) written in Rust
-
-- Proposed the e-invoicing module (EN 16931, Germany and Sweden) and own its delivery plan: 3 stages, 12 issues
-- Built `obop-edi`, a new crate that reads XRechnung (CII) invoices into one typed EN 16931 record, with safe XML input (no DTDs, node limits) and exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201))
-- Verified against the official KoSIT XRechnung test suite: all 48 cases read
-- Accounting and invoicing changes: reversing a journal entry books the opposite entry as a draft; a due date before the issue date is refused
-- Next: Swedish Peppol BIS 3.0 samples and validating the EN 16931 business rules
+- Proposed the e-invoicing module (EN 16931, Germany and Sweden) and own its delivery plan: 3 stages, 12 issues. Next: Swedish Peppol BIS 3.0 samples and EN 16931 business rule validation
+- Built `obop-edi`, a new crate that reads XRechnung (CII) invoices into one typed EN 16931 record, with safe XML input and exact decimals for money ([#201](https://github.com/SpaceCorps/obop/pull/201), merged); UBL reader for invoices and credit notes ([#203](https://github.com/SpaceCorps/obop/pull/203), in review)
+- All 48 cases in the official KoSIT XRechnung test suite are read; German test invoices with expected results, provenance and SHA-256 hashes ([#202](https://github.com/SpaceCorps/obop/pull/202), in review)
+- Also merged: pinned CEN validation artefacts and Peppol BIS Billing versions ([#166](https://github.com/SpaceCorps/obop/pull/166)), journal entry reversal ([#126](https://github.com/SpaceCorps/obop/pull/126)), invoice issue and due dates ([#127](https://github.com/SpaceCorps/obop/pull/127)), documentation on effects ([#139](https://github.com/SpaceCorps/obop/pull/139))
 
 `Rust` `XML (CII / UBL)` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
-<details>
-<summary>Example pull requests and delivery plan</summary>
+#### AI Engineering Intern · [Solutra AI](experience/solutra.md)
+*Nov 2026 – present* · A CRM for real-estate agencies with an AI assistant at its centre
 
-Several pull requests across the e-invoicing module and the core, for example:
+- Built an evaluation suite from real agent requests, with every answer checked in code: right language, facts in the data, no invented numbers or times, no actions nobody asked for
+- Writing to groups: one personal letter per buyer in a single step instead of a loop, the clearest gain in the next measurement
+- Corrections saved as lasting facts about a person; weekday shown next to every date, removing a whole class of wrong-day mistakes
+- A ranked "what do I do first today?" list per agent, computed in code, with a ready action for each point
 
-- [#201](https://github.com/SpaceCorps/obop/pull/201): New crate `obop-edi` that reads XRechnung (CII) invoices into one typed EN 16931 record
-- [#202](https://github.com/SpaceCorps/obop/pull/202): German test invoices with expected results, provenance and SHA-256 hashes
-- [#203](https://github.com/SpaceCorps/obop/pull/203): UBL reader for invoices and credit notes, filling the same record
-- [#166](https://github.com/SpaceCorps/obop/pull/166): Pinned the CEN validation artefacts and Peppol BIS Billing versions in the docs
-- [#126](https://github.com/SpaceCorps/obop/pull/126): Reversing a journal entry books the opposite entry as a draft
-- [#127](https://github.com/SpaceCorps/obop/pull/127): Optional issue and due dates on invoices; a due date before the issue date is refused
-- [#139](https://github.com/SpaceCorps/obop/pull/139): Documented which actions use effects
-
-**Delivery plan (3 stages, 12 issues)**
-1. Reading and validation
-2. Receiving and building XRechnung and Peppol files
-3. CI oracles and ZUGFeRD PDFs
-
-</details>
-
-#### AI Engineering Intern · Solutra AI
-*Nov 2026 – present* · A CRM for real-estate agencies with a built-in AI assistant. I measure the assistant, then improve what the measurements show.
-
-- Built an evaluation bank of 50 real assistant tasks (drafts, knowledge questions, multi-step flows, prompt-injection traps) with automatic code checks, and the rig that runs it against a seeded demo database
-- Wrote the baseline and follow-up measurements and the analysis of what changed and why
-- Morning list: one ranked "what do I do first today?" list per agent, computed in code, with a ready action card for each point
-- One email card with a personal letter per buyer for group writing, which cut tool calls for that task roughly in half
-- 10 pull requests, each one change with its own tests, tested offline and against the demo database before review
-
-`JavaScript` `Node.js` `React` `PostgreSQL` `Supabase` `Claude API (tool use)` `node:test`
-
-<details>
-<summary>More detail</summary>
-
-- Evaluation checks: language, required facts, grounding of numbers and times, cards, time limit
-- Rig guards against running on real data or a stale seed
-- Morning-list action cards include email drafts in five languages, following house style rules
-- Server-side conversation storage per turn, with per-turn usage measurement
-- Agent corrections saved as lasting facts about a contact
-- Tasks show their owner, accept a date without a time, and follow the "mine vs. whole agency" rule
-- Fixed answer assembly and how dates are shown to the model (weekday next to every date)
-
-</details>
+`Node.js` `React` `PostgreSQL / Supabase` `Claude API (tool use)` `automated evaluation` · [Read more →](experience/solutra.md)
 
 ---
 
@@ -95,7 +51,7 @@ CV analysis tool that extracts structured data from resumes and compares them to
 
 - Semantic matching between resumes and job descriptions using ChromaDB and sentence-transformers
 - Improved PDF text extraction for multi-column resumes using custom preprocessing with PyMuPDF after standard extraction produced unstructured output
-- OCR fallback for scanned/image-based PDFs (pytesseract)
+- PDF validation and preprocessing pipeline
 - FastAPI backend with JWT authentication, PostgreSQL with SQLAlchemy and Alembic migrations
 
 `Python` `FastAPI` `PostgreSQL` `ChromaDB` `sentence-transformers`
@@ -121,7 +77,7 @@ Live demo: https://fintracker-kw1h.onrender.com
 
 ---
 
-### Tech Stack
+### Tech I'm Using
 
 <p><b>Languages</b><br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -149,6 +105,12 @@ Live demo: https://fintracker-kw1h.onrender.com
 
 ---
 
-### Interests
+### Ask Me About
 
-Backend engineering · API design · RAG applications · LLM evaluation · Distributed systems · Software architecture
+Backend and API design · LLM evaluation · RAG · E-invoicing (EN 16931, XRechnung, Peppol)
+
+---
+
+### How to Reach Me
+
+Message me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or email [abhinav.singh9421L@gmail.com](mailto:abhinav.singh9421L@gmail.com).
