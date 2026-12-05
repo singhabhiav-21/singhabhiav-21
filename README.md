@@ -14,9 +14,9 @@
 
 ---
 
-## 💼 Experience
+## Experience
 
-### 🤖 Solutra AI
+### Solutra AI
 **Backend Engineering Intern**
 
 Solutra builds an operating system for small companies, starting with real-estate agencies. I've worked on two of its AI systems, making each one measurable first, then improving what the numbers showed.
@@ -30,7 +30,7 @@ Solutra builds an operating system for small companies, starting with real-estat
 
 <br>
 
-### 🧾 SpaceCorps
+### SpaceCorps
 **Software Engineering Intern**
 
 I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
@@ -42,9 +42,9 @@ I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) fo
 
 `Rust` `XML` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 📄 [Resume Grader](https://github.com/singhabhiav-21/resume_grader)
+### [Resume Grader](https://github.com/singhabhiav-21/resume_grader)
 CV analysis tool that extracts structured data from resumes and compares them to job descriptions using semantic search.
 
 - Semantic matching between resumes and job descriptions using ChromaDB and sentence-transformers
@@ -56,7 +56,7 @@ CV analysis tool that extracts structured data from resumes and compares them to
 
 <br>
 
-### 💰 [FinTracker](https://github.com/singhabhiav-21/financial_Tracker)
+### [FinTracker](https://github.com/singhabhiav-21/financial_Tracker)
 Personal finance app focused on backend design and deployment. [Live demo ↗](https://fintracker-kw1h.onrender.com)
 
 - REST API built with FastAPI and a custom DAO layer over MySQL (raw parameterized queries, no ORM)
@@ -66,7 +66,7 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 
 `Python` `FastAPI` `MySQL` `GitHub Actions`
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,rust,java,js,fastapi,spring,nodejs,react,postgres,mysql,supabase,docker,git,githubactions&perline=7" alt="Python, Rust, Java, JavaScript, FastAPI, Spring, Node.js, React, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions" />
@@ -74,13 +74,13 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 
 <p align="center">Also: Claude API (tool use) · pgvector · ChromaDB · sentence-transformers</p>
 
-## 💬 Ask Me About
+## Ask Me About
 
 Backend and API design · LLM evaluation · RAG · E-invoicing (EN 16931, XRechnung, Peppol)
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or at [abhinav.singh9421@gmail.com](mailto:abhinav.singh9421@gmail.com).
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
   <picture>
