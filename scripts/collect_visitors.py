@@ -92,8 +92,9 @@ def goatcounter_day(day):
         "end": f"{day.isoformat()}T23:59:59Z",
         "limit": 200,
     })
+    # GoatCounter only routes a request to its API when Content-Type is JSON
     data = get_json(f"https://{GC_CODE}.goatcounter.com/api/v0/stats/hits?{params}",
-                    {"Authorization": f"Bearer {GC_TOKEN}"})
+                    {"Authorization": f"Bearer {GC_TOKEN}", "Content-Type": "application/json"})
     if "hits" not in data:
         raise ValueError(f"unexpected GoatCounter response: {json.dumps(data)[:300]}")
     return split_hits(data)
