@@ -159,6 +159,8 @@
   .contact .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 16px 0 10px; }
 
   footer { margin-top: 70px; }
+  .visits { text-align: center; margin: 0 0 28px; }
+  .visits img { max-width: 92vw; height: auto; image-rendering: pixelated; }
   .ground { height: 56px; background: linear-gradient(var(--green) 0 12px, #008751 12px 20px, #ab5236 20px 100%); position: relative; }
   .ground::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; background: repeating-linear-gradient(90deg, var(--green) 0 8px, transparent 8px 24px); }
   .ground p { position: absolute; inset: 22px 0 0; text-align: center; color: var(--text); font-size: 20px; margin: 0; text-shadow: 2px 2px 0 var(--ink); }
@@ -374,8 +376,10 @@
 </div>
 
 <footer>
+  <p class="visits"><img src="visitors.svg" alt="Visitor counts for this website and my GitHub profile" height="45"></p>
   <div class="ground"><p>Abhinav Singh · 2026</p></div>
 </footer>
+<script data-goatcounter="https://singhabhiav21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 <script>
 (() => {

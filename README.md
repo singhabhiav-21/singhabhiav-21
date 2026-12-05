@@ -87,6 +87,10 @@ Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or 
 ## <img src="assets/pixel/icon-bolt.svg" width="24" alt="" /> GitHub Activity
 
 <p align="center">
+  <img src="docs/visitors.svg" alt="Visitor counts for my website and GitHub profile" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=singhabhiav-21&theme=tokyonight&hide_border=true" />
     <img src="https://streak-stats.demolab.com/?user=singhabhiav-21&hide_border=true" alt="GitHub contribution streak" />
@@ -101,3 +105,5 @@ Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or 
 </p>
 
 <img width="100%" src="assets/pixel/footer.svg" alt="" />
+
+<img src="https://singhabhiav21.goatcounter.com/count?p=/github-profile&t=GitHub%20profile" width="1" height="1" alt="" />
