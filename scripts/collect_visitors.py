@@ -8,7 +8,7 @@ Sources
   keeps 14 days, so collecting it daily builds a longer history.
 
 Environment
-- GOATCOUNTER_CODE   site code, e.g. "singhabhiav21" (default below)
+- GOATCOUNTER_CODE   site code, e.g. "singh-abhinav" (default below)
 - GOATCOUNTER_TOKEN  GoatCounter API token with "Read statistics" permission
 - TRAFFIC_TOKEN      optional GitHub token with Administration: read on this repo
 - GITHUB_REPOSITORY  owner/repo (set automatically in GitHub Actions)
@@ -31,7 +31,7 @@ CSV_PATH = os.path.join(ROOT, "stats", "visitors.csv")
 SUMMARY_PATH = os.path.join(ROOT, "stats", "summary.json")
 SVG_PATH = os.path.join(ROOT, "docs", "visitors.svg")
 
-GC_CODE = os.environ.get("GOATCOUNTER_CODE") or "singhabhiav21"
+GC_CODE = os.environ.get("GOATCOUNTER_CODE") or "singh-abhinav"
 GC_TOKEN = os.environ.get("GOATCOUNTER_TOKEN") or ""
 GH_TOKEN = os.environ.get("TRAFFIC_TOKEN") or ""
 REPO = os.environ.get("GITHUB_REPOSITORY") or "singhabhiav-21/singhabhiav-21"
@@ -44,8 +44,12 @@ RECHECK_DAYS = 3     # recent days are fetched again, as late hits can arrive
 
 def get_json(url, headers):
     req = urllib.request.Request(url, headers={"User-Agent": "visitor-stats-script", "Accept": "application/json", **headers})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.load(resp)
+    except urllib.error.HTTPError as e:
+        body = e.read(300).decode("utf-8", "replace")
+        raise ValueError(f"HTTP {e.code} from {url.split('?')[0]}: {body}") from None
 
 
 def load_rows():

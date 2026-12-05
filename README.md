@@ -106,4 +106,4 @@ Reach me on [LinkedIn](https://www.linkedin.com/in/abhinav-singh-0b66a1320/) or 
 
 <img width="100%" src="assets/pixel/footer.svg" alt="" />
 
-<img src="https://singhabhiav21.goatcounter.com/count?p=/github-profile&t=GitHub%20profile" width="1" height="1" alt="" />
+<img src="https://singh-abhinav.goatcounter.com/count?p=/github-profile&t=GitHub%20profile" width="1" height="1" alt="" />
