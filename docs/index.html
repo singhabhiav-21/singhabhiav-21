@@ -105,7 +105,7 @@
 
   /* header */
   header.hero { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; }
-  .sprite { width: 120px; height: 140px; display: block; filter: drop-shadow(6px 6px 0 rgba(0,0,0,.45)); animation: bob 1.2s steps(2) infinite; }
+  .sprite { width: 120px; height: 146px; display: block; filter: drop-shadow(6px 6px 0 rgba(0,0,0,.45)); animation: bob 1.2s steps(2) infinite; }
   @keyframes bob { 50% { transform: translateY(-4px); } }
   .tagline { font-size: 26px; margin: 0 0 6px; }
   .status { display: flex; align-items: center; gap: 10px; color: var(--green); margin: 8px 0 12px; }
@@ -175,7 +175,7 @@
     .grid, .hud, .skills { grid-template-columns: 1fr; }
     .box { padding: 18px 16px; }
     h2 { font-size: 15px; }
-    .sprite { width: 96px; height: 112px; }
+    .sprite { width: 96px; height: 117px; }
   }
 </style>
 </head>
@@ -384,23 +384,26 @@
 <script>
 (() => {
   // Pixel sprites: each row is a string, each character a colour key ("." = empty).
-  const C = { k: "#0a0c18", h: "#3b2416", s: "#f2b48a", e: "#0a0c18", m: "#c0465a", t: "#29adff", d: "#1a6fb0", y: "#ffec27", o: "#ffa300", r: "#ab5236", w: "#fff1e8", g: "#8a93b8", b: "#7a4a2a" };
+  const C = { k: "#0a0c18", h: "#3b2416", s: "#f2b48a", e: "#0a0c18", m: "#c0465a", u: "#262636", l: "#4a4a66", w: "#fff1e8", x: "#d03050", r: "#ab5236", f: "#0a0c18", y: "#ffec27", o: "#ffa300", g: "#8a93b8", b: "#7a4a2a" };
   const S = {
     player: [
-      "....hhhh....",
-      "..hhhhhhhh..",
-      ".hhhhhhhhhh.",
-      ".hhsssssshh.",
-      ".hssssssssh.",
-      "..sesssses..",
-      "..ssssssss..",
-      "..sssmmsss..",
-      "...ssssss...",
-      "..tttttttt..",
-      ".tttdttdttt.",
-      "tttttttttttt",
-      "ssttttttttss",
-      "..dddddddd..",
+      ".....hhhh.....",
+      "...hhhhhhhh...",
+      "..hhhhhhhhhh..",
+      "..hhsssssshh..",
+      "..hssssssssh..",
+      "...sesssses...",
+      "...ssssssss...",
+      "...sssmmsss...",
+      "....ssssss....",
+      "..uulwxxwluu..",
+      ".uuuulxxluuuu.",
+      ".uuuuuxxuuuuu.",
+      ".uuuuuxxuuuuu.",
+      ".ss.uuuuuu.ss.",
+      "....uu..uu.bbb",
+      "....ff..ff.byb",
+      "...........bbb",
     ],
     case: [
       "...kkkk...",
