@@ -35,14 +35,17 @@ Solutra builds an operating system for small companies, starting with real-estat
 <br>
 
 ### SpaceCorps Technology
+
 **Software Engineer**
 
-I proposed and lead the **e-invoicing module** (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's delivered in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, and CI oracles with ZUGFeRD PDFs.
+I proposed and lead the e-invoicing module (EN 16931, Germany and Sweden) for [obop](https://github.com/SpaceCorps/obop), an open-source business platform (ERP) in Rust. It's planned in three stages: reading and validating invoices, receiving and building XRechnung and Peppol files, then CI oracles and ZUGFeRD PDFs.
 
-- Built `obop-edi`, a Rust crate that reads German XRechnung invoices into one typed EN 16931 record (parties, lines, VAT and totals), with exact decimals for money
-- Hardened the XML input (no DTDs, limits on document size, safe failure on broken files) and verified it against the official KoSIT XRechnung test suite
-- Pinned the official CEN validation artefacts and Peppol BIS Billing versions the project builds against
-- Accounting and invoicing: reversing a journal entry books the opposite entry as a draft for review; optional issue and due dates, refusing a due date before the issue date; documented which actions trigger side effects
+- Built **obop-edi**, a Rust crate that reads e-invoices in both XML syntaxes (CII and UBL), covering XRechnung, Peppol BIS 3.0 and plain EN 16931, into one typed record, with exact decimals for money
+- Hardened XML input against malicious files: DTDs refused, and node, attribute and nesting limits are checked before parsing. An attribute flood that took ~34 s now fails in under a millisecond
+- Wrote German and Swedish test invoices (XRechnung, Peppol BIS with Swedish VAT rules, credit notes, reverse charge), checked against the official Peppol and EN 16931 rule files
+- Pinned the CEN validation artefacts and Peppol BIS Billing versions the project builds against
+- Accounting and invoicing: reversing a journal entry books the opposite entry as a draft; optional issue and due dates, refusing a due date before the issue date
+- Website: a blog with a first post on e-invoicing in seven languages, the OpenAPI document and structured data for search engines and AI agents
 
 `Rust` `XML` `EN 16931` `XRechnung` `Peppol` `GitHub Actions`
 
@@ -71,6 +74,16 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 `Python` `FastAPI` `MySQL` `GitHub Actions`
 
 ## <img src="assets/pixel/icon-star.svg" width="28" alt="" /> Tech Stack
+
+### Agentic Code Translation Pipeline (Softwerk AI Challenge)
+
+An LLM agent pipeline that translated the Python library sqlparse into Java 21. Private repository (challenge work); happy to walk through it.
+
+- Translated ~4,150 lines of Python (170 functions) into ~9,500 lines of Java 21, passing 465 of 501 ported tests (93%) for under $30 in model cost
+- Scripts do the routine work (analysis, scaffolding, data tables); agents only make judgment calls. Each translated function must compile and keep all passing tests green, or it is reverted and retried with feedback
+- Raised the pass rate from 22 to 465 tests by fixing 8 root causes in the pipeline, never by hand-editing the generated code
+
+`Python` `Java 21` `Claude (Opus, Sonnet)` `Gradle` `JUnit 5` `GitHub Actions`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,rust,java,js,fastapi,spring,nodejs,react,postgres,mysql,supabase,docker,git,githubactions&perline=7" alt="Python, Rust, Java, JavaScript, FastAPI, Spring, Node.js, React, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions" />
