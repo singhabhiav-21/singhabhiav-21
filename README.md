@@ -73,8 +73,6 @@ Personal finance app focused on backend design and deployment. [Live demo ↗](h
 
 `Python` `FastAPI` `MySQL` `GitHub Actions`
 
-## <img src="assets/pixel/icon-star.svg" width="28" alt="" /> Tech Stack
-
 ### Agentic Code Translation Pipeline (Softwerk AI Challenge)
 
 An LLM agent pipeline that translated the Python library sqlparse into Java 21. Private repository (challenge work); happy to walk through it.
@@ -84,6 +82,10 @@ An LLM agent pipeline that translated the Python library sqlparse into Java 21. 
 - Raised the pass rate from 22 to 465 tests by fixing 8 root causes in the pipeline, never by hand-editing the generated code
 
 `Python` `Java 21` `Claude (Opus, Sonnet)` `Gradle` `JUnit 5` `GitHub Actions`
+
+          
+## <img src="assets/pixel/icon-star.svg" width="28" alt="" /> Tech Stack
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,rust,java,js,fastapi,spring,nodejs,react,postgres,mysql,supabase,docker,git,githubactions&perline=7" alt="Python, Rust, Java, JavaScript, FastAPI, Spring, Node.js, React, PostgreSQL, MySQL, Supabase, Docker, Git, GitHub Actions" />
